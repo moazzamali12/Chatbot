@@ -1,0 +1,25 @@
+
+     
+
+      .app-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        max-width: 600px;
+        margin: 0 auto;
+        height: 100vh;
+      }
+
+      
+
+     
+
+      .welcome-message {
+        color: rgb(120, 120, 120);
+        text-align: center;
+      }
+
+      .loading-spinner {
+        width: 40px;
+        margin: -15px;
+      }
