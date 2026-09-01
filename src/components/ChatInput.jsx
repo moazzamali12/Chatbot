@@ -31,7 +31,7 @@ export function ChatInput ({chatMessages, setChatMessages}) {
           setIsLoading(true);
 
            const time = dayjs().valueOf();
-          const currentTime = dayjs(time).format('h:mma');
+         const currentTime = dayjs(time).format('h:mma');
           
          const newChatMessages = [
                 ...chatMessages,
@@ -44,6 +44,8 @@ export function ChatInput ({chatMessages, setChatMessages}) {
               ];
 
               setChatMessages(newChatMessages);
+
+              
               setInputText('');
 
               
@@ -79,6 +81,10 @@ export function ChatInput ({chatMessages, setChatMessages}) {
               
         }
 
+        function clearMessages () {
+        setChatMessages([]);
+        
+      }
         
 
         return (
@@ -96,6 +102,10 @@ export function ChatInput ({chatMessages, setChatMessages}) {
                 onClick={sendMessage}
                 className="send-btn"
               >Send</button>
+              <button 
+                onClick={clearMessages}
+                className="clear-button"
+              >Clear</button>
             </div>
           </>
         );

@@ -8,6 +8,16 @@
         margin-left: 10px;
       }
 
+      .clear-button {
+        padding: 12px 20px;
+        background-color: rgb(221, 221, 221);
+        border: none;
+        color: rgb(31, 31, 31);
+        font-size: 15px;
+        border-radius: 5px;
+        margin-left: 10px;
+      }
+
       .chat-input {
         padding: 10px 15px;
         font-size: 15px;
